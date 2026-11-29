@@ -3,7 +3,7 @@
 ```text
 ~/about $ whoami
 ──────────────────────────────────────────────────────────────────────────────────────────────────────
-  role     Graduating MSc student in experimental astroparticle Physics at Sapienza University of Rome
+  role     PhD student in experimental astroparticle Physics at Gran Sasso Science Institute (GSSI)
   group    DarkSide-20k
   topic    SiPM characterization, simulation, event reconstruction
   toolkit  Python, C++, C, bash, ROOT  
@@ -20,8 +20,7 @@ depending on context) and try, whenever possible, to keep my workflow free
 end-to-end.
 
 #### Get in touch
-- Website: *https://serangelo.github.io/*
-- Email: *serrecchia.1919476@studenti.uniroma1.it*
+- Email: *angelo.serrecchia@gssi.it*
 - ORCID: *https://orcid.org/0009-0000-8891-308X*
 
 ---
